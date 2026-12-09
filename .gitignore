@@ -1,0 +1,39 @@
+# Generated artefacts (induced libraries, plans, results, data).
+skills/
+results/
+traces/
+data/
+.playwright-mcp/
+
+# Model cache (sentence-transformers).
+.models/
+
+# Python build / cache.
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# Editor / OS.
+.vscode/
+.idea/
+.DS_Store
+
+# Env / secrets.
+.env
+.env.*
+*.log
+*.har
+*.trace
+*.trace.zip
+*.pem
+*.key
+*.p12
+*.pfx
+storage_state*.json
+playwright-report/
+test-results/

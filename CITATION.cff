@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use SkillMigrator in your research, please cite our paper."
+title: "SkillMigrator"
+type: software
+authors:
+  - family-names: "He"
+    given-names: "Shiqi"
+  - family-names: "Cui"
+    given-names: "Yue"
+  - family-names: "Wu"
+    given-names: "Feijie"
+  - family-names: "Ma"
+    given-names: "Xinyu"
+  - family-names: "Lu"
+    given-names: "Jiaheng"
+  - family-names: "Li"
+    given-names: "Yaliang"
+  - family-names: "Ding"
+    given-names: "Bolin"
+  - family-names: "Chowdhury"
+    given-names: "Mosharaf"
+repository-code: "https://github.com/SymbioticLab/SkillMigrator"
+url: "https://arxiv.org/abs/2606.17645"
+license: Apache-2.0
+preferred-citation:
+  type: conference-paper
+  title: "Beyond Domains: Reusing Web Skills via Transferable Interaction Patterns"
+  authors:
+    - family-names: "He"
+      given-names: "Shiqi"
+    - family-names: "Cui"
+      given-names: "Yue"
+    - family-names: "Wu"
+      given-names: "Feijie"
+    - family-names: "Ma"
+      given-names: "Xinyu"
+    - family-names: "Lu"
+      given-names: "Jiaheng"
+    - family-names: "Li"
+      given-names: "Yaliang"
+    - family-names: "Ding"
+      given-names: "Bolin"
+    - family-names: "Chowdhury"
+      given-names: "Mosharaf"
+  collection-title: "Advances in Neural Information Processing Systems"
+  year: 2026
+  url: "https://arxiv.org/abs/2606.17645"

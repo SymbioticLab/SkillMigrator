@@ -1,0 +1,9 @@
+# SkillMigrator (tested with Python 3.10).
+agentscope==1.0.1            # ReAct policy, DashScope / OpenAI models, MCP client
+sentence-transformers>=2.7   # frozen sentence encoder e(.)
+apted>=1.0.3                 # tree edit distance of the layout score (Eq. 3)
+scipy>=1.11                  # Hungarian solves of Stages A and B
+numpy>=1.26
+huggingface_hub>=0.23        # scripts/prepare_mind2web.py
+pyarrow>=14                  # Multimodal-Mind2Web parquet files
+# The live agent also needs Node.js >= 18 (npx runs @playwright/mcp@0.0.77).
